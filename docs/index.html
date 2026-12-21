@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사회복무 알리미</title>
+<meta name="theme-color" content="#1546a0">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  :root{
+    --bg:#f4f6fa; --card:#fff; --ink:#16202e; --sub:#5b6676; --line:#e3e7ee;
+    --pri:#1546a0; --pri2:#e8effb; --hot:#d2361f; --hot2:#fdecea; --ok:#1d8a4e;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f141b; --card:#18202b; --ink:#e8edf4; --sub:#9aa6b6; --line:#2a3442;
+      --pri:#7fa8ff; --pri2:#1d2a40; --hot:#ff7a66; --hot2:#3a2220; --ok:#5fd394; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px calc(40px + env(safe-area-inset-bottom))}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+  h1{font-size:22px;margin:0;letter-spacing:-.02em}
+  .status{font-size:13px;color:var(--sub);text-align:right}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:6px;vertical-align:1px}
+  .dot.bad{background:var(--hot)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+  h2{font-size:15px;margin:0 0 12px;color:var(--sub);font-weight:600}
+  .alert{background:var(--hot2);border-color:transparent}
+  .alert h2{color:var(--hot)}
+  .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:420px){.btns{grid-template-columns:1fr}}
+  a.btn{display:block;padding:14px 14px;border-radius:10px;background:var(--pri2);color:var(--pri);
+    text-decoration:none;font-weight:600;font-size:15px}
+  a.btn small{display:block;font-weight:400;color:var(--sub);font-size:12px;margin-top:2px}
+  a.btn.main{background:var(--pri);color:#fff;grid-column:1/-1;font-size:17px;padding:16px}
+  a.btn.main small{color:rgba(255,255,255,.8)}
+  ul{list-style:none;margin:0;padding:0}
+  li{padding:12px 0;border-top:1px solid var(--line)}
+  li:first-child{border-top:0;padding-top:0}
+  li a{color:var(--ink);text-decoration:none;font-weight:600}
+  li a:hover{text-decoration:underline}
+  .meta{font-size:12px;color:var(--sub);margin-top:2px}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;vertical-align:2px}
+  .tag.hot{background:var(--hot2);color:var(--hot)}
+  .tag.new{background:var(--hot);color:#fff}
+  .empty{color:var(--sub);font-size:14px}
+  .err{font-size:12px;color:var(--hot);margin-top:6px;white-space:pre-wrap}
+  .foot{font-size:12px;color:var(--sub);text-align:center;margin-top:20px}
+  .foot a{color:var(--sub)}
+  details summary{cursor:pointer;color:var(--sub);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>사회복무 알리미</h1>
+    <div class="status" id="status">불러오는 중…</div>
+  </header>
+
+  <section id="menuAlert" class="alert" hidden>
+    <h2>🚨 최근 새로 열린 신청 메뉴</h2>
+    <ul id="newMenus"></ul>
+  </section>
+
+  <section>
+    <h2>바로 신청·조회</h2>
+    <div class="btns">
+      <a class="btn main" target="_blank" rel="noopener"
+         href="https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=11324">
+        소집일자·복무기관 본인선택 신청
+        <small>병무민원포털 · 본인인증 후 신청</small></a>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22345">
+        본인선택 접수현황<small>기관별 경쟁률·잔여 확인</small></a>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=11328">
+        접수 및 선발결과 조회<small>내 신청 결과</small></a>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22084">
+        재학생입영(소집) 수시 신청<small>재학생·국외 연기자</small></a>
+      <a class="btn" target="_blank" rel="noopener"
+         href="https://www.mma.go.kr/board/boardList.do?mc=usr0000379&gesipan_id=2">
+        병무청 공지사항<small>원문 게시판</small></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>사회복무요원 관련 공고</h2>
+    <ul id="notices"><li class="empty">불러오는 중…</li></ul>
+  </section>
+
+  <section>
+    <details>
+      <summary>민원포털 사회복무 메뉴 전체 보기</summary>
+      <ul id="menus" style="margin-top:12px"></ul>
+    </details>
+  </section>
+
+  <div class="foot">
+    10분마다 병무청 사이트를 자동으로 확인해요. 새 공고가 뜨면 이메일로 알려드려요.<br>
+    신청은 병무청에서 본인인증 후 직접 진행하세요. · <span id="repo"></span>
+  </div>
+</div>
+
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https:\/\/(www\.mma\.go\.kr|mwpt\.mma\.go\.kr)\//.test(u) ? u : "#";
+
+function parseKst(s){ // "YYYY-MM-DD HH:MM"
+  if(!s) return null;
+  const d = new Date(s.replace(" ", "T") + ":00+09:00");
+  return isNaN(d) ? null : d;
+}
+function ago(d){
+  if(!d) return "";
+  const m = Math.round((Date.now() - d) / 60000);
+  if (m < 1) return "방금";
+  if (m < 60) return m + "분 전";
+  if (m < 1440) return Math.round(m/60) + "시간 전";
+  return Math.round(m/1440) + "일 전";
+}
+const isRecent = (s, hours) => { const d = parseKst(s); return d && (Date.now() - d) < hours*3600e3; };
+
+async function load(){
+  let data;
+  try{
+    const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"});
+    data = await r.json();
+  }catch(e){
+    document.getElementById("status").textContent = "아직 데이터가 없어요 (첫 실행 전)";
+    document.getElementById("notices").innerHTML = '<li class="empty">감시가 시작되면 여기에 공고가 표시돼요.</li>';
+    return;
+  }
+
+  const last = parseKst(data.last_checked);
+  const stale = !last || (Date.now() - last) > 60*60e3;
+  const bad = !data.ok || stale;
+  document.getElementById("status").innerHTML =
+    `<span class="dot ${bad?"bad":""}"></span>마지막 확인 ${esc(ago(last))}` +
+    (data.ok ? "" : `<div class="err">사이트 확인 오류</div>`) +
+    (stale && data.ok ? `<div class="err">1시간 넘게 확인이 없어요</div>` : "");
+
+  // 공고
+  const list = (data.notices || []).filter(n => n.related).slice(0, 40);
+  document.getElementById("notices").innerHTML = list.length ? list.map(n => `
+    <li>
+      ${isRecent(n.seen_at, 72) ? '<span class="tag new">NEW</span>' : ""}
+      ${n.hot ? '<span class="tag hot">수시·본인선택</span>' : ""}
+      <a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener">${esc(n.title)}</a>
+      <div class="meta">${esc(n.board)} · ${esc(n.date)}</div>
+    </li>`).join("") : '<li class="empty">아직 관련 공고가 없어요.</li>';
+
+  // 메뉴
+  const menus = Object.values(data.menus || {});
+  const fresh = menus.filter(m => isRecent(m.seen_at, 72));
+  const menuLi = m => `<li><a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.name)}</a>
+      ${m.seen_at ? `<div class="meta">처음 발견 ${esc(m.seen_at)}</div>` : ""}</li>`;
+  document.getElementById("menus").innerHTML = menus.map(menuLi).join("");
+  const box = document.getElementById("menuAlert");
+  if (fresh.length) {
+    document.getElementById("newMenus").innerHTML = fresh.map(menuLi).join("");
+    box.hidden = false;
+  }
+}
+load();
+setInterval(load, 60000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
