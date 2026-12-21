@@ -49,7 +49,12 @@ MUST_ANY = ["사회복무"]
 # 강조(수시/본인선택 등)
 HOT_WORDS = ["수시", "본인선택", "추가", "잔여", "재학생입영"]
 
-MAX_KEEP = 300         # 기억해 둘 관련 공고 수(검색 결과보다 넉넉해야 중복 알림이 없음)
+# 이메일을 받을 지역. 지방청 공고 제목 앞의 [인천] 같은 표시로 판단한다.
+# 지역 표시가 없는 병무청 본청(전국) 공고와 민원포털 신청 메뉴 알림은 항상 받는다.
+# 모든 지역을 받으려면 빈 목록 [] 으로 두면 된다. 예: ["인천", "서울"]
+MY_REGIONS = ["인천"]
+
+MAX_KEEP = 300        # 기억해 둘 관련 공고 수(검색 결과보다 넉넉해야 중복 알림이 없음)
 FAIL_ALERT_AT = 12     # 연속 실패 n회(약 2시간)면 이메일로 알림
 
 
@@ -224,6 +229,16 @@ def mail_body(new_notices, new_menus):
 
 
 # ---------------------------------------------------------------- 메인
+def region_ok(title):
+    """[인천] 같은 지역 표시가 MY_REGIONS 에 있거나, 지역 표시가 없는(전국) 공고면 True."""
+    if not MY_REGIONS:
+        return True
+    m = re.match(r"\s*\[([^\]]+)\]", title)
+    if not m:
+        return True
+    return any(r in m.group(1) for r in MY_REGIONS)
+
+
 def load_state():
     try:
         with open(DATA_PATH, encoding="utf-8") as f:
@@ -330,8 +345,12 @@ def main():
     if first_run:
         print("첫 실행: 현재 목록을 기준으로 저장만 하고 메일은 보내지 않습니다.")
         return
+    skipped = [n for n in new_notices if not region_ok(n["title"])]
+    new_notices = [n for n in new_notices if region_ok(n["title"])]
+    for n in skipped:
+        print("  (다른 지역이라 메일 생략):", n["title"])
     if new_notices or new_menus:
-        tag = "🚨 신청 메뉴 오픈" if new_menus else ("🔥 수시/본인선택 공고" if any(n.get("hot") for n in new_notices) else "새 공고")
+        tag ="🚨 신청 메뉴 오픈" if new_menus else ("🔥 수시/본인선택 공고" if any(n.get("hot") for n in new_notices) else "새 공고")
         first = (new_menus[0]["name"] if new_menus else new_notices[0]["title"])
         send_mail(f"[사회복무 알리미] {tag}: {first}", mail_body(new_notices, new_menus))
     if fails == FAIL_ALERT_AT:
