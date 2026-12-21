@@ -1,0 +1,56 @@
+name: 사회복무 공고 감시
+
+on:
+  schedule:
+    # 10분마다 (GitHub 사정에 따라 몇 분 늦어질 수 있음)
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      test_mail:
+        description: "테스트 메일만 보내기"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 테스트 메일
+        if: ${{ inputs.test_mail }}
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python watcher/check.py --test-mail
+
+      - name: 병무청 확인
+        if: ${{ !inputs.test_mail }}
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python watcher/check.py
+
+      - name: 결과 저장
+        if: ${{ !inputs.test_mail }}
+        run: |
+          git config user.name "mma-watcher-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data.json
+          git diff --cached --quiet || git commit -m "확인 $(TZ=Asia/Seoul date '+%m-%d %H:%M')"
+          git pull --rebase --quiet || true
+          git push
