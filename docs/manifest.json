@@ -1,0 +1,11 @@
+{
+  "name": "사회복무 알리미",
+  "short_name": "사회복무알리미",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1546a0",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
