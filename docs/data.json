@@ -1,0 +1,661 @@
+{
+ "last_checked": "2026-12-21 13:58",
+ "ok": true,
+ "errors": [],
+ "consecutive_failures": 0,
+ "notices": [
+  {
+   "id": "1523684",
+   "no": "1523684",
+   "board": "지방청 공지사항",
+   "title": "[서울] 「사회복무요원 소집대상 중 상근예비역복무 희망」 제도 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=18&gsgeul_no=1523684&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523680",
+   "no": "1523680",
+   "board": "지방청 공지사항",
+   "title": "[대전.충남] 「사회복무요원 소집대상 중 상근예비역복무 희망」 제도 안내",
+   "date": "2026-12-15",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=39&gsgeul_no=1523680&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523673",
+   "no": "1523673",
+   "board": "지방청 공지사항",
+   "title": "[인천] 사회복무요원 소집대상자 중 상근예비역 복무 희망 신청 안내",
+   "date": "2026-12-14",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=174&gsgeul_no=1523673&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523585",
+   "no": "1523585",
+   "board": "지방청 공지사항",
+   "title": "[전북] 2027년 사회복무요원 본인선택 복무기관 공석 정보 알림",
+   "date": "2026-11-30",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=47&gsgeul_no=1523585&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523582",
+   "no": "1523582",
+   "board": "지방청 공지사항",
+   "title": "[강원] 2027년 사회복무요원 본인선택(2차) 복무기관 공석 정보(수정)",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=8&gsgeul_no=1523582&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523579",
+   "no": "1523579",
+   "board": "지방청 공지사항",
+   "title": "[광주.전남] 2027년 사회복무요원 본인선택 소집신청 복무기관 공석 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=35&gsgeul_no=1523579&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523578",
+   "no": "1523578",
+   "board": "지방청 공지사항",
+   "title": "[인천] 2027년도 사회복무요원 본인선택 2차 공석현황 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=174&gsgeul_no=1523578&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523577",
+   "no": "1523577",
+   "board": "지방청 공지사항",
+   "title": "[대구.경북] 2027년 사회복무요원 본인선택(소집대상자 전원) 일자 및 공석안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=11&gsgeul_no=1523577&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523575",
+   "no": "1523575",
+   "board": "지방청 공지사항",
+   "title": "[경인] 2027년도 사회복무요원 소집일자 및 복무기관 본인선택 접수 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=31&gsgeul_no=1523575&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523573",
+   "no": "1523573",
+   "board": "지방청 공지사항",
+   "title": "[대전.충남] 2027년 사회복무요원 소집신청 2차(사회복무요원 소집대상자 전원) 접수 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=39&gsgeul_no=1523573&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523572",
+   "no": "1523572",
+   "board": "지방청 공지사항",
+   "title": "[제주] 2027년 사회복무요원 소집일자 및 복무기관 본인선택 접수 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=55&gsgeul_no=1523572&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523569",
+   "no": "1523569",
+   "board": "지방청 공지사항",
+   "title": "[강원영동] 2027년 사회복무요원 소집일자 및 복무기관 본인선택 접수 안내",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=63&gsgeul_no=1523569&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523517",
+   "no": "1523517",
+   "board": "지방청 공지사항",
+   "title": "[부산.울산] 2027년도 사회복무요원 출퇴근 가능 확인서",
+   "date": "2026-11-18",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=20&gsgeul_no=1523517&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523441",
+   "no": "1523441",
+   "board": "지방청 공지사항",
+   "title": "[강원] 2027년 사회복무요원 본인선택(1차) 복무기관 공석 정보(수정)",
+   "date": "2026-11-06",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=8&gsgeul_no=1523441&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523435",
+   "no": "1523435",
+   "board": "지방청 공지사항",
+   "title": "[대전.충남] 2027년 사회복무요원 본인선택(1차) 접수 및 공석 안내",
+   "date": "2026-11-06",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=39&gsgeul_no=1523435&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523434",
+   "no": "1523434",
+   "board": "지방청 공지사항",
+   "title": "[광주.전남] 2027년 사회복무요원 재학생 및 국외입영연기자 소집신청 복무기관 공석 안내",
+   "date": "2026-11-06",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=35&gsgeul_no=1523434&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523432",
+   "no": "1523432",
+   "board": "지방청 공지사항",
+   "title": "[강원영동] 2027년도 사회복무요원 재학생 및 국외입영연기자 소집신청 접수 안내",
+   "date": "2026-11-06",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=63&gsgeul_no=1523432&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523413",
+   "no": "1523413",
+   "board": "지방청 공지사항",
+   "title": "[서울] 27년도 사회복무요원 재학생 및 국외입영연기자 소집신청 접수안내",
+   "date": "2026-11-05",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=18&gsgeul_no=1523413&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523406",
+   "no": "1523406",
+   "board": "병무청 공지사항",
+   "title": "2026년 사회복무요원 체험수기 및 사진 심사결과 알림",
+   "date": "2026-11-04",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523406&mc=usr0000379&jbc_gonggibodo=0",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523292",
+   "no": "1523292",
+   "board": "지방청 공지사항",
+   "title": "[강원] 2026년 사회복무요원 수시 재학생입영원(7차) 접수 안내 및 공석현황",
+   "date": "2026-10-20",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=8&gsgeul_no=1523292&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1523255",
+   "no": "1523255",
+   "board": "병무청 공지사항",
+   "title": "사회복무요원 소집대상자 직업선호도 검사 활용 안내",
+   "date": "2026-10-15",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523255&mc=usr0000379&jbc_gonggibodo=0",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523144",
+   "no": "1523144",
+   "board": "지방청 공지사항",
+   "title": "[강원] 2026년 사회복무요원 수시 재학생입영원(6차) 접수 안내 및 공석현황",
+   "date": "2026-09-29",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=8&gsgeul_no=1523144&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1522495",
+   "no": "1522495",
+   "board": "병무청 공지사항",
+   "title": "2026년 사회복무요원 체험수기·사진 공모",
+   "date": "2026-06-29",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1522495&mc=usr0000379&jbc_gonggibodo=0",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1520999",
+   "no": "1520999",
+   "board": "병무청 공지사항",
+   "title": "현역병 복무 중 역종 변경자(현역병→사회복무요원) 장병내일준비적금 추가가입 안내",
+   "date": "2025-11-24",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1520999&mc=usr0000379&jbc_gonggibodo=0",
+   "related": true,
+   "hot": true,
+   "seen_at": ""
+  },
+  {
+   "id": "1518779",
+   "no": "1518779",
+   "board": "병무청 공지사항",
+   "title": "사회복무요원 장병내일준비적금 재정지원(사회복귀준비금) 안내",
+   "date": "2024-12-31",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1518779&mc=usr0000379&jbc_gonggibodo=0",
+   "related": true,
+   "hot": false,
+   "seen_at": ""
+  },
+  {
+   "id": "1523718",
+   "no": "1523718",
+   "board": "병무청 공지사항",
+   "title": "'27년 현역병입영 본인선택원 수시 접수 일정(1분기) 안내",
+   "date": "2026-12-21",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523718&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523655",
+   "no": "1523655",
+   "board": "병무청 공지사항",
+   "title": "2027년도 병역판정검사 일자 및 장소 본인선택 신청 안내",
+   "date": "2026-12-11",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523655&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523648",
+   "no": "1523648",
+   "board": "병무청 공지사항",
+   "title": "‘20세 검사 후 입영’ 신청 안내",
+   "date": "2026-12-10",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523648&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523605",
+   "no": "1523605",
+   "board": "병무청 공지사항",
+   "title": "2027년도 상근예비역 권역별 소요 공개",
+   "date": "2026-12-01",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523605&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523594",
+   "no": "1523594",
+   "board": "병무청 공지사항",
+   "title": "제5기 공정병역 국민모니터단 모집",
+   "date": "2026-12-01",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523594&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523247",
+   "no": "1523247",
+   "board": "병무청 공지사항",
+   "title": "국세외수입 체납자 실태 확인을 위한 개인정보 처리 업무 위탁 알림",
+   "date": "2026-10-13",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523247&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523023",
+   "no": "1523023",
+   "board": "병무청 공지사항",
+   "title": "2028-2029년도 입영대상 군 중견의요원 선발계획 안내",
+   "date": "2026-09-09",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523023&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1517679",
+   "no": "1517679",
+   "board": "병무청 공지사항",
+   "title": "전자적(이메일, 모바일) 통지서 수신 동의 방법",
+   "date": "2024-07-24",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1517679&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1522309",
+   "no": "1522309",
+   "board": "병무청 공지사항",
+   "title": "(개인정보 영향평가 요약본) 병무행정 디지털플랫폼 구축",
+   "date": "2026-06-02",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1522309&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1518920",
+   "no": "1518920",
+   "board": "병무청 공지사항",
+   "title": "(개인정보 영향평가 요약본) 데이터 통합 병역면탈 조기경보체계 구축",
+   "date": "2025-01-23",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1518920&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523653",
+   "no": "1523653",
+   "board": "병무청 공지사항",
+   "title": "『2027년 예비군대체복무요원 소집일자 본인선택」 안내",
+   "date": "2026-12-11",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523653&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523416",
+   "no": "1523416",
+   "board": "병무청 공지사항",
+   "title": "’27년도 전문연구·산업기능요원 군사교육소집일자 본인선택 안내",
+   "date": "2026-11-05",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523416&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1521088",
+   "no": "1521088",
+   "board": "병무청 공지사항",
+   "title": "2026년도 병역판정검사 일자 및 장소 본인선택 신청 안내",
+   "date": "2025-12-09",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1521088&mc=usr0000379&jbc_gonggibodo=0",
+   "related": false
+  },
+  {
+   "id": "1523699",
+   "no": "1523699",
+   "board": "지방청 공지사항",
+   "title": "[부산.울산] 2027년도 병역판정검사 일자 및 장소 본인선택 안내",
+   "date": "2026-12-17",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=20&gsgeul_no=1523699&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523692",
+   "no": "1523692",
+   "board": "지방청 공지사항",
+   "title": "[제주] 2027년 병역판정검사 일자 및 장소 본인선택 실시 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=55&gsgeul_no=1523692&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523691",
+   "no": "1523691",
+   "board": "지방청 공지사항",
+   "title": "[제주] '20세 병역판정검사 후 입영' 본인선택 실시 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=55&gsgeul_no=1523691&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523690",
+   "no": "1523690",
+   "board": "지방청 공지사항",
+   "title": "[경남] 2027년도 병역판정검사 일자 및 장소 본인선택 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=51&gsgeul_no=1523690&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523688",
+   "no": "1523688",
+   "board": "지방청 공지사항",
+   "title": "[서울] 2027년도 병역판정검사 일자 및 장소 본인선택 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=18&gsgeul_no=1523688&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523686",
+   "no": "1523686",
+   "board": "지방청 공지사항",
+   "title": "[인천] 2027년도 병역판정검사 일자 및 장소 본인선택 안내",
+   "date": "2026-12-16",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=174&gsgeul_no=1523686&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523679",
+   "no": "1523679",
+   "board": "지방청 공지사항",
+   "title": "[충북] 2027년도 병역판정검사 일자 및 장소 본인선택 신청 안내",
+   "date": "2026-12-15",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=43&gsgeul_no=1523679&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523675",
+   "no": "1523675",
+   "board": "지방청 공지사항",
+   "title": "[대구.경북] 2027년도 병역판정검사 일자 및 장소 본인선택 안내",
+   "date": "2026-12-15",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=11&gsgeul_no=1523675&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523576",
+   "no": "1523576",
+   "board": "지방청 공지사항",
+   "title": "[서울] 서울지방병무청 복무기관 공석정보(2차 본인선택)",
+   "date": "2026-11-27",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=18&gsgeul_no=1523576&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523462",
+   "no": "1523462",
+   "board": "지방청 공지사항",
+   "title": "[대구.경북] ’27년도 전문연구·산업기능요원 군사교육소집일자 본인선택 안내",
+   "date": "2026-11-11",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=11&gsgeul_no=1523462&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  }
+ ],
+ "menus": {
+  "11324": {
+   "no": "11324",
+   "name": "소집일자 및 복무기관 본인선택(선발)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=11324",
+   "seen_at": ""
+  },
+  "11328": {
+   "no": "11328",
+   "name": "소집일자 및 복무기관 본인선택(선발) > 접수 및 선발결과 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=11328",
+   "seen_at": ""
+  },
+  "22345": {
+   "no": "22345",
+   "name": "소집일자 및 복무기관 본인선택(선발) > 접수현황 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22345",
+   "seen_at": ""
+  },
+  "22248": {
+   "no": "22248",
+   "name": "소집일자 및 복무기관 본인선택(선발) > 본인선택 취소",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22248",
+   "seen_at": ""
+  },
+  "22376": {
+   "no": "22376",
+   "name": "재학생입영원 및 본인선택 최종경쟁률 조회(이전연도)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22376",
+   "seen_at": ""
+  },
+  "22377": {
+   "no": "22377",
+   "name": "재학생입영원 및 본인선택 최종경쟁률 조회(이전연도) > 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22377",
+   "seen_at": ""
+  },
+  "22083": {
+   "no": "22083",
+   "name": "재학생입영(소집)등 신청(수시)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22083",
+   "seen_at": ""
+  },
+  "22084": {
+   "no": "22084",
+   "name": "재학생입영(소집)등 신청(수시) > 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22084",
+   "seen_at": ""
+  },
+  "22085": {
+   "no": "22085",
+   "name": "재학생입영(소집)등 신청(수시) > 접수 취소",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22085",
+   "seen_at": ""
+  },
+  "22412": {
+   "no": "22412",
+   "name": "재학생입영(소집)등 신청(수시) > 선발결과 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22412",
+   "seen_at": ""
+  },
+  "22082": {
+   "no": "22082",
+   "name": "소집일자 연기원 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22082",
+   "seen_at": ""
+  },
+  "22262": {
+   "no": "22262",
+   "name": "소집일자 연기포기원 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22262",
+   "seen_at": ""
+  },
+  "22426": {
+   "no": "22426",
+   "name": "사회복무요원 제복 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22426",
+   "seen_at": ""
+  },
+  "22427": {
+   "no": "22427",
+   "name": "사회복무요원 제복 신청 > 제복 신청(변경)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22427",
+   "seen_at": ""
+  },
+  "22428": {
+   "no": "22428",
+   "name": "사회복무요원 제복 신청 > 제복 최종 신청사항 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22428",
+   "seen_at": ""
+  },
+  "22099": {
+   "no": "22099",
+   "name": "장애인 및 국가유공 등록자 병역처분변경 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22099",
+   "seen_at": ""
+  },
+  "22098": {
+   "no": "22098",
+   "name": "여비지급 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22098",
+   "seen_at": ""
+  },
+  "22100": {
+   "no": "22100",
+   "name": "입영(소집) 일자/부대 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22100",
+   "seen_at": ""
+  },
+  "22102": {
+   "no": "22102",
+   "name": "입영일자/결과조회 (유관기관 담당자) ",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22102",
+   "seen_at": ""
+  },
+  "22106": {
+   "no": "22106",
+   "name": "사회복무요원소집통지서 ",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22106",
+   "seen_at": ""
+  },
+  "22104": {
+   "no": "22104",
+   "name": "입영 연기기간 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22104",
+   "seen_at": ""
+  },
+  "22105": {
+   "no": "22105",
+   "name": "복무 확인서 발급(사회복무요원, 산업, 전문, 승선근무)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22105",
+   "seen_at": ""
+  },
+  "22097": {
+   "no": "22097",
+   "name": "병적증명서 발급 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22097",
+   "seen_at": ""
+  },
+  "22382": {
+   "no": "22382",
+   "name": "경력증명서 발급(학점인정 신청용)",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22382",
+   "seen_at": ""
+  },
+  "22383": {
+   "no": "22383",
+   "name": "경력증명서 발급(학점인정 신청용) > 경력증명서 신청",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22383",
+   "seen_at": ""
+  },
+  "22384": {
+   "no": "22384",
+   "name": "경력증명서 발급(학점인정 신청용) > 경력증명서 발급",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22384",
+   "seen_at": ""
+  },
+  "22422": {
+   "no": "22422",
+   "name": "본인선택 선발자 출퇴근가능 주소 제출",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22422",
+   "seen_at": ""
+  },
+  "22409": {
+   "no": "22409",
+   "name": "사회복무요원 본인선택 탈락여부 조회",
+   "url": "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp?menuNo=22409",
+   "seen_at": ""
+  }
+ },
+ "last_new_at": "2026-12-21 13:58"
+}
