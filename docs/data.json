@@ -1,10 +1,10 @@
 {
- "last_checked": "2026-12-23 06:54",
+ "last_checked": "2026-12-23 10:50",
  "ok": false,
  "errors": [
-  "지방청 공지사항: 게시판 형식이 바뀐 것 같습니다(tbody 없음)"
+  "병무청 공지사항: 게시판 형식이 바뀐 것 같습니다(tbody 없음)"
  ],
- "consecutive_failures": 2,
+ "consecutive_failures": 3,
  "notices": [
   {
    "id": "1523723",
