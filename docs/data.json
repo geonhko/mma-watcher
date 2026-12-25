@@ -1,8 +1,10 @@
 {
- "last_checked": "2026-12-25 21:40",
- "ok": true,
- "errors": [],
- "consecutive_failures": 0,
+ "last_checked": "2026-12-26 04:02",
+ "ok": false,
+ "errors": [
+  "병무청 공지사항: 게시판 형식이 바뀐 것 같습니다(tbody 없음)"
+ ],
+ "consecutive_failures": 1,
  "notices": [
   {
    "id": "1523723",
