@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-12-28 05:57",
+ "last_checked": "2026-12-28 16:10",
  "ok": true,
  "errors": [],
  "consecutive_failures": 0,
@@ -495,6 +495,15 @@
    "title": "[대구.경북] ’27년도 전문연구·산업기능요원 군사교육소집일자 본인선택 안내",
    "date": "2026-11-11",
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=11&gsgeul_no=1523462&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523745",
+   "no": "1523745",
+   "board": "병무청 공지사항",
+   "title": "2027년 병무청 제19기 청춘예찬기자단 모집",
+   "date": "2026-12-28",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523745&mc=usr0000379&jbc_gonggibodo=0",
    "related": false
   }
  ],
