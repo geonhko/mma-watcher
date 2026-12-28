@@ -1,8 +1,13 @@
 {
- "last_checked": "2026-12-28 16:10",
- "ok": true,
- "errors": [],
- "consecutive_failures": 0,
+ "last_checked": "2026-12-29 02:50",
+ "ok": false,
+ "errors": [
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)>"
+ ],
+ "consecutive_failures": 1,
  "notices": [
   {
    "id": "1523723",
