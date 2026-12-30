@@ -1,10 +1,8 @@
 {
- "last_checked": "2026-12-30 19:01",
- "ok": false,
- "errors": [
-  "병무청 공지사항: 게시판 형식이 바뀐 것 같습니다(tbody 없음)"
- ],
- "consecutive_failures": 1,
+ "last_checked": "2026-12-31 02:36",
+ "ok": true,
+ "errors": [],
+ "consecutive_failures": 0,
  "notices": [
   {
    "id": "1523723",
@@ -260,6 +258,39 @@
    "seen_at": ""
   },
   {
+   "id": "1523095",
+   "no": "1523095",
+   "board": "지방청 공지사항",
+   "title": "[대전.충남] 2026년도 사회복무요원 재학생입영원 추가 접수 계획 안내",
+   "date": "2026-09-21",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=39&gsgeul_no=1523095&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": "2026-12-31 02:36"
+  },
+  {
+   "id": "1523088",
+   "no": "1523088",
+   "board": "지방청 공지사항",
+   "title": "[경인] 2026년도 사회복무요원 재학생입영원 추가 접 ...",
+   "date": "2026-09-21",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=31&gsgeul_no=1523088&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": "2026-12-31 02:36"
+  },
+  {
+   "id": "1523047",
+   "no": "1523047",
+   "board": "지방청 공지사항",
+   "title": "[광주.전남] 2026년 사회복무요원 수시 재학생입영원(3차) 접수 안내",
+   "date": "2026-09-14",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=35&gsgeul_no=1523047&mc=usr0000053&jbc_gonggibodo=16",
+   "related": true,
+   "hot": true,
+   "seen_at": "2026-12-31 02:36"
+  },
+  {
    "id": "1522495",
    "no": "1522495",
    "board": "병무청 공지사항",
@@ -507,6 +538,24 @@
    "date": "2026-12-28",
    "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=2&gsgeul_no=1523745&mc=usr0000379&jbc_gonggibodo=0",
    "related": false
+  },
+  {
+   "id": "1523421",
+   "no": "1523421",
+   "board": "지방청 공지사항",
+   "title": "[서울] 2027년 전문연구/산업기능요원 군사교육소집일자 본인선택 실시 안내",
+   "date": "2026-11-05",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=18&gsgeul_no=1523421&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
+  },
+  {
+   "id": "1523420",
+   "no": "1523420",
+   "board": "지방청 공지사항",
+   "title": "[경남] '27년도 전문연구·산업기능요원 군사교육소집일자 본인선택 안내",
+   "date": "2026-11-05",
+   "url": "https://www.mma.go.kr/board/boardView.do?gesipan_id=51&gsgeul_no=1523420&mc=usr0000053&jbc_gonggibodo=16",
+   "related": false
   }
  ],
  "menus": {
@@ -679,5 +728,5 @@
    "seen_at": ""
   }
  },
- "last_new_at": "2026-12-22 06:14"
+ "last_new_at": "2026-12-31 02:36"
 }
