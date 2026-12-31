@@ -1,14 +1,14 @@
 {
- "last_checked": "2027-01-01 03:20",
+ "last_checked": "2027-01-01 08:46",
  "ok": false,
  "errors": [
-  "https://www.mma.go.kr/board/boardList.do 접속 실패: HTTP Error 404: Not Found",
-  "https://www.mma.go.kr/board/boardList.do 접속 실패: HTTP Error 404: Not Found",
-  "https://www.mma.go.kr/board/boardList.do 접속 실패: HTTP Error 404: Not Found",
-  "https://www.mma.go.kr/board/boardList.do 접속 실패: HTTP Error 404: Not Found",
-  "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp 접속 실패: HTTP Error 404: Not Found"
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: Remote end closed connection without response",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: Remote end closed connection without response",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: Remote end closed connection without response",
+  "https://www.mma.go.kr/board/boardList.do 접속 실패: Remote end closed connection without response",
+  "https://mwpt.mma.go.kr/caisBMHS/index_mwps.jsp 접속 실패: Remote end closed connection without response"
  ],
- "consecutive_failures": 2,
+ "consecutive_failures": 3,
  "notices": [
   {
    "id": "1523723",
